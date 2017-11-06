@@ -1,4 +1,4 @@
-### Git and GitHub Beginner Tutorial 3 - Getting started - Install Git (windows) ======================================================== 
+### Git and GitHub Beginner Tutorial 3 - Getting started - Install Git (windows) ================================================
 Today we will learn ——————————— 
 1. How to install Git on windows 
 2. Adding project/files to git for tracking 
