@@ -1,1 +1,1 @@
-Welcome to the js_training wiki!
+[[Tutorial|Git and GitHub Beginner Tutorial 3]]
